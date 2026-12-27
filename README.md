@@ -61,7 +61,7 @@
 
 ## What I'm Doing
 
-- 🔭 Working on university and personal projects
+- 🔭 Working on university and personal projects, plus open-source contributions
 - 🌱 Expanding my knowledge of **PHP**, **C#** and web development
 - 🛠️ Building practical tools while improving my software engineering skills
 
