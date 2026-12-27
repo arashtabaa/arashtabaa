@@ -82,37 +82,17 @@
 
 <p align="center">
   <a href="https://github.com/arashtabaa">
-    <img
-      width="560"
-      src="https://github-stats-extended.vercel.app/api?username=arashtabaa&show_icons=true&count_private=true&include_all_commits=true&hide_border=false&bg_color=0B0D12&title_color=E8C97A&text_color=CFC6B4&icon_color=C9A45C&border_color=3A2F1A&ring_color=E8C97A&custom_title=Arash%20Tabatabaei"
-      alt="GitHub Stats"
-    />
+    <img height="195" src="https://github-stats-extended.vercel.app/api?username=arashtabaa&show_icons=true&count_private=true&include_all_commits=true&hide_border=false&bg_color=0B0D12&title_color=E8C97A&text_color=CFC6B4&icon_color=C9A45C&border_color=3A2F1A&ring_color=E8C97A&custom_title=Arash%20Tabatabaei" alt="GitHub Stats" />
+  </a>
+  <a href="https://github.com/arashtabaa?tab=repositories">
+    <img height="195" src="https://github-stats-extended.vercel.app/api/top-langs/?username=arashtabaa&layout=compact&langs_count=6&hide_border=false&bg_color=0B0D12&title_color=E8C97A&text_color=CFC6B4&icon_color=C9A45C&border_color=3A2F1A" alt="Most Used Languages" />
   </a>
 </p>
 
-<p align="left">
-  <img
-    height="180"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arashtabaa&theme=github_dark"
-    alt="GitHub Stats"
-  />
-
-  <img
-    height="180"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=arashtabaa&theme=github_dark&utcOffset=3.5"
-    alt="Productive Time"
-  />
-</p>
-
----
-
-## Contribution Streak
-
-<p align="left">
-  <img
-    src="https://streak-stats.demolab.com?user=arashtabaa&theme=github-dark-blue&border=30363D&background=0D1117"
-    alt="GitHub Streak"
-  />
+<p align="center">
+  <a href="https://github.com/arashtabaa">
+    <img src="https://streak-stats.demolab.com?user=arashtabaa&background=0B0D12&border=3A2F1A&stroke=3A2F1A&ring=E8C97A&fire=C9A45C&currStreakNum=F3E5C3&sideNums=CFC6B4&currStreakLabel=E8C97A&sideLabels=A79E8D&dates=A79E8D" alt="GitHub Streak" />
+  </a>
 </p>
 
 ---
@@ -169,22 +149,6 @@
   />
 </a>
 
-</p>
-
----
-
-## Most Used Languages
-
-<p align="left">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arashtabaa&theme=github_dark"
-    alt="Languages by Repository"
-  />
-
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=arashtabaa&theme=github_dark"
-    alt="Languages by Commits"
-  />
 </p>
 
 ---
