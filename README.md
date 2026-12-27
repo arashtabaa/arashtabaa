@@ -83,7 +83,7 @@
 <p align="center">
   <a href="https://github.com/arashtabaa">
     <img
-      width="100%"
+      width="560"
       src="https://github-stats-extended.vercel.app/api?username=arashtabaa&show_icons=true&count_private=true&include_all_commits=true&hide_border=false&bg_color=0B0D12&title_color=E8C97A&text_color=CFC6B4&icon_color=C9A45C&border_color=3A2F1A&ring_color=E8C97A&custom_title=Arash%20Tabatabaei"
       alt="GitHub Stats"
     />
