@@ -81,7 +81,13 @@
 ## GitHub Overview
 
 <p align="center">
-  <img width="100%" src="./assets/stats-luxury.svg" alt="GitHub Stats" />
+  <a href="https://github.com/arashtabaa">
+    <img
+      width="100%"
+      src="https://github-stats-extended.vercel.app/api?username=arashtabaa&show_icons=true&count_private=true&include_all_commits=true&hide_border=false&bg_color=0B0D12&title_color=E8C97A&text_color=CFC6B4&icon_color=C9A45C&border_color=3A2F1A&ring_color=E8C97A&custom_title=Arash%20Tabatabaei"
+      alt="GitHub Stats"
+    />
+  </a>
 </p>
 
 <p align="left">
@@ -115,17 +121,53 @@
 
 <p align="left">
 
-<a href="https://github.com/arashtabaa/DataArrayApp"><img width="420" src="./assets/repo-DataArrayApp.svg" alt="DataArrayApp" /></a>
+<a href="https://github.com/arashtabaa/DataArrayApp">
+  <img
+    width="278"
+    src="https://github-stats-extended.vercel.app/api/pin/?username=arashtabaa&repo=DataArrayApp&theme=github-dark&bg_color=0D1117&title_color=F9F9FA&text_color=909193&hide_border=false&border_color=30363D&icon_color=1F6FEB"
+    alt="DataArrayApp"
+  />
+</a>
 
-<a href="https://github.com/arashtabaa/Stack-QueueApp"><img width="420" src="./assets/repo-Stack-QueueApp.svg" alt="Stack Queue App" /></a>
+<a href="https://github.com/arashtabaa/Stack-QueueApp">
+  <img
+    width="278"
+    src="https://github-stats-extended.vercel.app/api/pin/?username=arashtabaa&repo=Stack-QueueApp&theme=github-dark&bg_color=0D1117&title_color=F9F9FA&text_color=909193&hide_border=false&border_color=30363D&icon_color=1F6FEB"
+    alt="Stack Queue App"
+  />
+</a>
 
-<a href="https://github.com/arashtabaa/General-Tree"><img width="420" src="./assets/repo-General-Tree.svg" alt="General Tree" /></a>
+<a href="https://github.com/arashtabaa/General-Tree">
+  <img
+    width="278"
+    src="https://github-stats-extended.vercel.app/api/pin/?username=arashtabaa&repo=General-Tree&theme=github-dark&bg_color=0D1117&title_color=F9F9FA&text_color=909193&hide_border=false&border_color=30363D&icon_color=1F6FEB"
+    alt="General Tree"
+  />
+</a>
 
-<a href="https://github.com/arashtabaa/ATM-Queue"><img width="420" src="./assets/repo-ATM-Queue.svg" alt="ATM Queue" /></a>
+<a href="https://github.com/arashtabaa/ATM-Queue">
+  <img
+    width="278"
+    src="https://github-stats-extended.vercel.app/api/pin/?username=arashtabaa&repo=ATM-Queue&theme=github-dark&bg_color=0D1117&title_color=F9F9FA&text_color=909193&hide_border=false&border_color=30363D&icon_color=1F6FEB"
+    alt="ATM Queue"
+  />
+</a>
 
-<a href="https://github.com/arashtabaa/CoursePlanner"><img width="420" src="./assets/repo-CoursePlanner.svg" alt="Course Planner" /></a>
+<a href="https://github.com/arashtabaa/CoursePlanner">
+  <img
+    width="278"
+    src="https://github-stats-extended.vercel.app/api/pin/?username=arashtabaa&repo=CoursePlanner&theme=github-dark&bg_color=0D1117&title_color=F9F9FA&text_color=909193&hide_border=false&border_color=30363D&icon_color=1F6FEB"
+    alt="Course Planner"
+  />
+</a>
 
-<a href="https://github.com/arashtabaa/wednesday2025-app"><img width="420" src="./assets/repo-wednesday2025-app.svg" alt="Wednesday 2025 App" /></a>
+<a href="https://github.com/arashtabaa/wednesday2025-app">
+  <img
+    width="278"
+    src="https://github-stats-extended.vercel.app/api/pin/?username=arashtabaa&repo=wednesday2025-app&theme=github-dark&bg_color=0D1117&title_color=F9F9FA&text_color=909193&hide_border=false&border_color=30363D&icon_color=1F6FEB"
+    alt="Wednesday 2025 App"
+  />
+</a>
 
 </p>
 
