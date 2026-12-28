@@ -22,9 +22,8 @@
   <source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/pixel-header?username=arashtabaa&title=%3E+Tech+Stack&mode=light" />
   <img src="https://astraman.ir/api/section/pixel-header?username=arashtabaa&title=%3E+Tech+Stack&mode=dark" width="100%" alt="Tech Stack" />
 </picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/tech?username=arashtabaa&key=typescript&mode=light" /><img src="https://astraman.ir/api/section/tech?username=arashtabaa&key=typescript&mode=dark" width="216" alt="TypeScript" /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/tech?username=arashtabaa&key=rust&mode=light" /><img src="https://astraman.ir/api/section/tech?username=arashtabaa&key=rust&mode=dark" width="216" alt="Rust" /></picture>
 <picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/tech?username=arashtabaa&key=csharp&mode=light" /><img src="https://astraman.ir/api/section/tech?username=arashtabaa&key=csharp&mode=dark" width="216" alt="C#" /></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/tech?username=arashtabaa&key=python&mode=light" /><img src="https://astraman.ir/api/section/tech?username=arashtabaa&key=python&mode=dark" width="216" alt="Python" /></picture>
 <picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/tech?username=arashtabaa&key=php&mode=light" /><img src="https://astraman.ir/api/section/tech?username=arashtabaa&key=php&mode=dark" width="216" alt="PHP" /></picture>
 
 <br><br>
