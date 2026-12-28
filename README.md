@@ -8,6 +8,8 @@
 
 <a href="https://github.com/arashtabaa"><picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/button?username=arashtabaa&key=github&label=GitHub&mode=light" /><img src="https://astraman.ir/api/section/button?username=arashtabaa&key=github&label=GitHub&mode=dark" width="156" alt="GitHub" /></picture></a>
 <a href="https://astraman.ir"><picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/button?username=arashtabaa&key=portfolio&label=Portfolio&mode=light" /><img src="https://astraman.ir/api/section/button?username=arashtabaa&key=portfolio&label=Portfolio&mode=dark" width="156" alt="Portfolio" /></picture></a>
+<a href="https://t.me/mrdetective"><picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/button?username=arashtabaa&key=telegram&label=Telegram&mode=light" /><img src="https://astraman.ir/api/section/button?username=arashtabaa&key=telegram&label=Telegram&mode=dark" width="156" alt="Telegram" /></picture></a>
+<a href="https://discord.com/users/restoftime"><picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/button?username=arashtabaa&key=discord&label=Discord&mode=light" /><img src="https://astraman.ir/api/section/button?username=arashtabaa&key=discord&label=Discord&mode=dark" width="156" alt="Discord" /></picture></a>
 
 
 
