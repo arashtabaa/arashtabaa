@@ -1,173 +1,48 @@
-## Introduction
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/pixel-room?username=arashtabaa&mode=light" />
+  <img src="https://astraman.ir/api/section/pixel-room?username=arashtabaa&mode=dark" width="100%" alt="Arash Tabatabaei astra room" />
+</picture><sub>The window shows the weather in my city right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
+<br><br>
 
-<p align="center">
-  <a href="https://github.com/arashtabaa">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=25&pause=1000&color=4493F8&center=true&vCenter=true&random=false&width=700&height=45&lines=Software+Engineering+Student;Trying+to+expand+my+programming+skills;Building+with+C%23+and+PHP"
-      alt="Typing SVG"
-    />
-  </a>
-</p>
 
-<h3 align="center">
-  Hey there, I'm <a href="https://github.com/arashtabaa">Arash</a> 👋
-</h3>
 
-<p align="center">
-  <a href="https://github.com/arashtabaa">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=21&pause=999999999&color=F7F7F7&center=true&vCenter=true&random=false&width=700&height=45&lines=Code+enthusiast+on+a+journey+to+master+the+digital+realm+%F0%9F%9A%80"
-      alt="Typing SVG"
-    />
-  </a>
-</p>
+<a href="https://github.com/arashtabaa"><picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/button?username=arashtabaa&key=github&label=GitHub&mode=light" /><img src="https://astraman.ir/api/section/button?username=arashtabaa&key=github&label=GitHub&mode=dark" width="156" alt="GitHub" /></picture></a>
+<a href="https://astraman.ir"><picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/button?username=arashtabaa&key=portfolio&label=Portfolio&mode=light" /><img src="https://astraman.ir/api/section/button?username=arashtabaa&key=portfolio&label=Portfolio&mode=dark" width="156" alt="Portfolio" /></picture></a>
 
-<p align="center">
-  <a href="https://t.me/qrtes">
-    <img
-      alt="Telegram"
-      src="https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white"
-    />
-  </a>
 
-  <a href="https://discord.gg/restoftime">
-    <img
-      alt="Discord"
-      src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white"
-    />
-  </a>
 
-  <a href="https://github.com/arashtabaa?tab=repositories&sort=stargazers">
-    <img
-      alt="GitHub Stars"
-      src="https://custom-icon-badges.demolab.com/github/stars/arashtabaa?color=B8B92B&style=for-the-badge&labelColor=959532&logo=star"
-    />
-  </a>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/about?username=arashtabaa&mode=light" /><img src="https://astraman.ir/api/section/about?username=arashtabaa&mode=dark" width="100%" alt="About Arash Tabatabaei" /></picture>
 
-  <a href="https://github.com/arashtabaa">
-    <img
-      alt="GitHub Followers"
-      src="https://img.shields.io/github/followers/arashtabaa?color=236ad3&style=for-the-badge&logo=github&label=Follow"
-    />
-  </a>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/pixel-hud?username=arashtabaa&mode=light" /><img src="https://astraman.ir/api/section/pixel-hud?username=arashtabaa&mode=dark" width="100%" alt="Commits, pull requests, stars and best streak" /></picture>
 
-  <img
-    alt="Profile Views"
-    src="https://komarev.com/ghpvc/?username=arashtabaa&style=for-the-badge&color=236AD3"
-  />
-</p>
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/pixel-header?username=arashtabaa&title=%3E+Tech+Stack&mode=light" />
+  <img src="https://astraman.ir/api/section/pixel-header?username=arashtabaa&title=%3E+Tech+Stack&mode=dark" width="100%" alt="Tech Stack" />
+</picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/tech?username=arashtabaa&key=typescript&mode=light" /><img src="https://astraman.ir/api/section/tech?username=arashtabaa&key=typescript&mode=dark" width="216" alt="TypeScript" /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/tech?username=arashtabaa&key=csharp&mode=light" /><img src="https://astraman.ir/api/section/tech?username=arashtabaa&key=csharp&mode=dark" width="216" alt="C#" /></picture>
 
-## What I'm Doing
+<br><br>
 
-- 🔭 Working on university and personal projects
-- 🌱 Expanding my knowledge of **PHP**, **C#** and web development
-- 🛠️ Building practical tools while improving my software engineering skills
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/pixel-header?username=arashtabaa&title=%3E+Projects&mode=light" />
+  <img src="https://astraman.ir/api/section/pixel-header?username=arashtabaa&title=%3E+Projects&mode=dark" width="100%" alt="Projects" />
+</picture>
 
----
+<a href="https://github.com/arashtabaa/StageWizard"><picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/pixel-card?username=arashtabaa&i=0&r=StageWizard&mode=light" /><img src="https://astraman.ir/api/section/pixel-card?username=arashtabaa&i=0&r=StageWizard&mode=dark" width="48%" alt="StageWizard" /></picture></a>
+<a href="https://github.com/arashtabaa/sonic-transfer"><picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/pixel-card?username=arashtabaa&i=1&r=sonic-transfer&mode=light" /><img src="https://astraman.ir/api/section/pixel-card?username=arashtabaa&i=1&r=sonic-transfer&mode=dark" width="48%" alt="sonic-transfer" /></picture></a>
+<br>
+<a href="https://github.com/arashtabaa/paksaz"><picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/pixel-card?username=arashtabaa&i=2&r=paksaz&mode=light" /><img src="https://astraman.ir/api/section/pixel-card?username=arashtabaa&i=2&r=paksaz&mode=dark" width="48%" alt="paksaz" /></picture></a>
+<a href="https://github.com/arashtabaa/wednesday2025-app"><picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/pixel-card?username=arashtabaa&i=3&r=wednesday2025-app&mode=light" /><img src="https://astraman.ir/api/section/pixel-card?username=arashtabaa&i=3&r=wednesday2025-app&mode=dark" width="48%" alt="wednesday2025-app" /></picture></a>
 
-## Languages & Tools
 
-<p align="left">
-  <img
-    src="https://skillicons.dev/icons?i=visualstudio,cs,vscode,php,react,js,html,css,git,github"
-    alt="Languages and Tools"
-  />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/pixel-header?username=arashtabaa&title=%3E+Activity&mode=light" />
+  <img src="https://astraman.ir/api/section/pixel-header?username=arashtabaa&title=%3E+Activity&mode=dark" width="100%" alt="Activity" />
+</picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://astraman.ir/api/section/activity?username=arashtabaa&mode=light" /><img src="https://astraman.ir/api/section/activity?username=arashtabaa&mode=dark" width="100%" alt="Contributions in the last 12 months" /></picture>
 
----
 
-## GitHub Overview
 
-<p align="center">
-  <a href="https://github.com/arashtabaa">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api?username=arashtabaa&show_icons=true&count_private=true&include_all_commits=true&hide_border=false&bg_color=0B0D12&title_color=E8C97A&text_color=CFC6B4&icon_color=C9A45C&border_color=3A2F1A&ring_color=E8C97A&custom_title=Arash%20Tabatabaei" alt="GitHub Stats" />
-  </a>
-  <a href="https://github.com/arashtabaa?tab=repositories">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=arashtabaa&layout=compact&langs_count=6&hide_border=false&bg_color=0B0D12&title_color=E8C97A&text_color=CFC6B4&icon_color=C9A45C&border_color=3A2F1A" alt="Most Used Languages" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/arashtabaa">
-    <img width="99%" src="https://streak-stats.demolab.com?user=arashtabaa&background=0B0D12&border=3A2F1A&stroke=3A2F1A&ring=E8C97A&fire=C9A45C&currStreakNum=F3E5C3&sideNums=CFC6B4&currStreakLabel=E8C97A&sideLabels=A79E8D&dates=A79E8D" alt="GitHub Streak" />
-  </a>
-</p>
-
----
-
-## Top Repositories
-
-<p align="left">
-
-<a href="https://github.com/arashtabaa/DataArrayApp">
-  <img
-    width="278"
-    src="https://github-stats-extended.vercel.app/api/pin/?username=arashtabaa&repo=DataArrayApp&theme=github-dark&bg_color=0D1117&title_color=F9F9FA&text_color=909193&hide_border=false&border_color=30363D&icon_color=1F6FEB"
-    alt="DataArrayApp"
-  />
-</a>
-
-<a href="https://github.com/arashtabaa/Stack-QueueApp">
-  <img
-    width="278"
-    src="https://github-stats-extended.vercel.app/api/pin/?username=arashtabaa&repo=Stack-QueueApp&theme=github-dark&bg_color=0D1117&title_color=F9F9FA&text_color=909193&hide_border=false&border_color=30363D&icon_color=1F6FEB"
-    alt="Stack Queue App"
-  />
-</a>
-
-<a href="https://github.com/arashtabaa/General-Tree">
-  <img
-    width="278"
-    src="https://github-stats-extended.vercel.app/api/pin/?username=arashtabaa&repo=General-Tree&theme=github-dark&bg_color=0D1117&title_color=F9F9FA&text_color=909193&hide_border=false&border_color=30363D&icon_color=1F6FEB"
-    alt="General Tree"
-  />
-</a>
-
-<a href="https://github.com/arashtabaa/ATM-Queue">
-  <img
-    width="278"
-    src="https://github-stats-extended.vercel.app/api/pin/?username=arashtabaa&repo=ATM-Queue&theme=github-dark&bg_color=0D1117&title_color=F9F9FA&text_color=909193&hide_border=false&border_color=30363D&icon_color=1F6FEB"
-    alt="ATM Queue"
-  />
-</a>
-
-<a href="https://github.com/arashtabaa/CoursePlanner">
-  <img
-    width="278"
-    src="https://github-stats-extended.vercel.app/api/pin/?username=arashtabaa&repo=CoursePlanner&theme=github-dark&bg_color=0D1117&title_color=F9F9FA&text_color=909193&hide_border=false&border_color=30363D&icon_color=1F6FEB"
-    alt="Course Planner"
-  />
-</a>
-
-<a href="https://github.com/arashtabaa/wednesday2025-app">
-  <img
-    width="278"
-    src="https://github-stats-extended.vercel.app/api/pin/?username=arashtabaa&repo=wednesday2025-app&theme=github-dark&bg_color=0D1117&title_color=F9F9FA&text_color=909193&hide_border=false&border_color=30363D&icon_color=1F6FEB"
-    alt="Wednesday 2025 App"
-  />
-</a>
-
-</p>
-
----
-
-## Contribution Snake
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/arashtabaa/arashtabaa/output/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/arashtabaa/arashtabaa/output/github-contribution-grid-snake.svg"
-    />
-    <img
-      alt="GitHub Contribution Snake"
-      src="https://raw.githubusercontent.com/arashtabaa/arashtabaa/output/github-contribution-grid-snake.svg"
-    />
-  </picture>
-</p>
+<sub>Astra Room · self-hosted at https://astraman.ir · language icons by Simple Icons (CC0)</sub>
